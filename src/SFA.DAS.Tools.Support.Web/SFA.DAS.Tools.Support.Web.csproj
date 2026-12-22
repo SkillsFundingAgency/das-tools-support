@@ -19,7 +19,7 @@
     <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="10.0.2" />
     <PackageReference Include="SFA.DAS.CommitmentsV2.Api.Client" Version="8.29.1" />
     <PackageReference Include="SFA.DAS.Configuration.AzureTableStorage" Version="3.0.84" />
-    <PackageReference Include="SFA.DAS.DfESignIn.Auth" Version="17.1.223-prerelease-2" />
+    <PackageReference Include="SFA.DAS.DfESignIn.Auth" Version="17.1.225" />
     <PackageReference Include="SFA.DAS.Learners" Version="1.1.181" />
     <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.19.1" />
     <PackageReference Include="System.Text.Json" Version="10.0.9" />
